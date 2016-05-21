@@ -1,3 +1,6 @@
+[[_TOC_]]
+
+
 # 大标题 #
 
 Welcome to the yszou.github.io wiki!
@@ -7,4 +10,14 @@ Welcome to the yszou.github.io wiki!
 
 
 不知道
+
+
+# 第二个标题 #
+
+```python
+def a(self):
+    pass
+```
+
+
 
