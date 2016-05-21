@@ -1,6 +1,3 @@
-<<GlobalTOC()>>
-
-
 
 
 # 大标题 #
@@ -22,4 +19,5 @@ def a(self):
 ```
 
 
+[[ install/python ]]
 
