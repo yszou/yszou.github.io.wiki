@@ -19,5 +19,5 @@ def a(self):
 ```
 
 
-[[ install/python ]]
+[[ python ]]
 
